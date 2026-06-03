@@ -1,0 +1,214 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|solutionrelative:\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|solutionrelative:\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\formaddstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|solutionrelative:\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\formaddstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|solutionrelative:\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|c:\\users\\user\\desktop\\\u043D\u0430\u0434\u043E\\\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\formpatients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|solutionrelative:\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\formpatients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\formpatients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|solutionrelative:\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\formpatients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\formeditpatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|solutionrelative:\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\formeditpatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\formeditpatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|solutionrelative:\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\formeditpatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|solutionrelative:\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\formaddstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|solutionrelative:\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\formaddstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|solutionrelative:\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CB308946-97F1-4C7D-9158-A8CA44A683F7}|\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E.csproj|solutionrelative:\u043E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormPatients.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormPatients.cs",
+              "RelativeDocumentMoniker": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormPatients.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormPatients.cs",
+              "RelativeToolTip": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormPatients.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:46:20.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormPatients.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormPatients.cs",
+              "RelativeDocumentMoniker": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormPatients.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormPatients.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormPatients.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:46:19.199Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormAdmin.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormAdmin.cs",
+              "RelativeDocumentMoniker": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormAdmin.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormAdmin.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormAdmin.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:44:53.616Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormAddStaff.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormAddStaff.cs",
+              "RelativeDocumentMoniker": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormAddStaff.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormAddStaff.cs",
+              "RelativeToolTip": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormAddStaff.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAwwAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:44:24.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormAddStaff.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormAddStaff.cs",
+              "RelativeDocumentMoniker": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormAddStaff.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormAddStaff.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormAddStaff.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:44:22.516Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\Form3.cs",
+              "RelativeDocumentMoniker": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\Form3.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:39:58.447Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\Form3.cs",
+              "RelativeDocumentMoniker": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\Form3.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\Form3.cs",
+              "RelativeToolTip": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\Form3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:40:04.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormAdmin.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormAdmin.cs",
+              "RelativeDocumentMoniker": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormAdmin.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormAdmin.cs",
+              "RelativeToolTip": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormAdmin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:44:55.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormEditPatient.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormEditPatient.cs",
+              "RelativeDocumentMoniker": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormEditPatient.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormEditPatient.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormEditPatient.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:45:05.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormEditPatient.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormEditPatient.cs",
+              "RelativeDocumentMoniker": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormEditPatient.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormEditPatient.cs",
+              "RelativeToolTip": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\FormEditPatient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:45:06.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\Form2.cs",
+              "RelativeDocumentMoniker": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\Form2.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\Form2.cs",
+              "RelativeToolTip": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\Form2.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAowA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:38:38.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\Form2.cs",
+              "RelativeDocumentMoniker": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\Form2.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043D\u0430\u0434\u043E\\\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "\u041E\u0447\u0435\u043D\u044C \u043D\u0430\u0434\u043E\\Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:38:31.793Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

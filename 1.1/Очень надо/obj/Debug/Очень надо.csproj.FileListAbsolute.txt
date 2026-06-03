@@ -1,0 +1,893 @@
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Очень надо.exe.config
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Очень надо.exe
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Очень надо.pdb
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\obj\Debug\Очень надо.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\obj\Debug\Очень_надо.Form1.resources
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\obj\Debug\Очень_надо.Form2.resources
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\obj\Debug\Очень_надо.Form3.resources
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\obj\Debug\Очень_надо.FormAddStaff.resources
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\obj\Debug\Очень_надо.FormAdmin.resources
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\obj\Debug\Очень_надо.FormPatients.resources
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\obj\Debug\Очень_надо.Properties.Resources.resources
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\obj\Debug\Очень надо.csproj.GenerateResource.cache
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\obj\Debug\Очень надо.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\obj\Debug\Очень надо.exe
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\obj\Debug\Очень надо.pdb
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.barcodes.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.commons.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.forms.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.io.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.kernel.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.layout.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.pdfa.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.pdfua.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.sign.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.styledxmlparser.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.svg.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Buffers.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Memory.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Security.AccessControl.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Security.Cryptography.Xml.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.ValueTuple.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.barcodes.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.commons.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.forms.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.io.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.kernel.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.layout.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.pdfa.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.pdfua.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.sign.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.styledxmlparser.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.svg.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Buffers.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Memory.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Security.AccessControl.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Security.Cryptography.Xml.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\System.ValueTuple.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\obj\Debug\Очень надо.csproj.Up2Date
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\obj\Debug\Очень_надо.FormEditPatient.resources
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\bcpkix-fips-1.0.2.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\bc-fips-1.0.2.dll
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.xml
+C:\Users\User\Desktop\надо\Очень надо\Очень надо\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Очень надо.exe.config
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Очень надо.exe
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Очень надо.pdb
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.barcodes.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.commons.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.forms.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.io.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.kernel.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.layout.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.pdfa.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.pdfua.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.sign.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.styledxmlparser.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.svg.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Buffers.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Memory.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Security.AccessControl.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Security.Cryptography.Xml.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.ValueTuple.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\bcpkix-fips-1.0.2.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\bc-fips-1.0.2.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.barcodes.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.commons.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.forms.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.io.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.kernel.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.layout.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.pdfa.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.pdfua.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.sign.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.styledxmlparser.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.svg.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Buffers.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Memory.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Security.AccessControl.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Security.Cryptography.Xml.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\System.ValueTuple.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.xml
+C:\Users\User\Desktop\надо\Очень надо\obj\Debug\Очень надо.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\надо\Очень надо\obj\Debug\Очень_надо.Form1.resources
+C:\Users\User\Desktop\надо\Очень надо\obj\Debug\Очень_надо.Form2.resources
+C:\Users\User\Desktop\надо\Очень надо\obj\Debug\Очень_надо.Form3.resources
+C:\Users\User\Desktop\надо\Очень надо\obj\Debug\Очень_надо.FormAddStaff.resources
+C:\Users\User\Desktop\надо\Очень надо\obj\Debug\Очень_надо.FormAdmin.resources
+C:\Users\User\Desktop\надо\Очень надо\obj\Debug\Очень_надо.FormEditPatient.resources
+C:\Users\User\Desktop\надо\Очень надо\obj\Debug\Очень_надо.FormPatients.resources
+C:\Users\User\Desktop\надо\Очень надо\obj\Debug\Очень_надо.Properties.Resources.resources
+C:\Users\User\Desktop\надо\Очень надо\obj\Debug\Очень надо.csproj.GenerateResource.cache
+C:\Users\User\Desktop\надо\Очень надо\obj\Debug\Очень надо.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\надо\Очень надо\obj\Debug\Очень надо.csproj.Up2Date
+C:\Users\User\Desktop\надо\Очень надо\obj\Debug\Очень надо.exe
+C:\Users\User\Desktop\надо\Очень надо\obj\Debug\Очень надо.pdb
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.bouncy-castle-adapter.dll
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\User\Desktop\надо\Очень надо\bin\Debug\itext.bouncy-castle-adapter.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Очень надо.exe.config
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Очень надо.exe
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Очень надо.pdb
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.barcodes.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.bouncy-castle-adapter.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.commons.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.forms.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.io.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.kernel.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.layout.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.pdfa.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.pdfua.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.sign.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.styledxmlparser.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.svg.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Buffers.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Memory.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Security.AccessControl.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Security.Cryptography.Xml.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.ValueTuple.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\bcpkix-fips-1.0.2.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\bc-fips-1.0.2.dll
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.barcodes.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.bouncy-castle-adapter.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.commons.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.forms.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.io.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.kernel.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.layout.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.pdfa.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.pdfua.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.sign.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.styledxmlparser.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.svg.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Buffers.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Memory.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Security.AccessControl.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Security.Cryptography.Xml.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\System.ValueTuple.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.xml
+C:\Users\User\Desktop\надо\nova\Очень надо\obj\Debug\Очень надо.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\надо\nova\Очень надо\obj\Debug\Очень_надо.FormLogin.resources
+C:\Users\User\Desktop\надо\nova\Очень надо\obj\Debug\Очень_надо.FormPatientInfo.resources
+C:\Users\User\Desktop\надо\nova\Очень надо\obj\Debug\Очень_надо.FormAssignBed.resources
+C:\Users\User\Desktop\надо\nova\Очень надо\obj\Debug\Очень_надо.FormAddStaff.resources
+C:\Users\User\Desktop\надо\nova\Очень надо\obj\Debug\Очень_надо.FormAdmin.resources
+C:\Users\User\Desktop\надо\nova\Очень надо\obj\Debug\Очень_надо.FormEditPatient.resources
+C:\Users\User\Desktop\надо\nova\Очень надо\obj\Debug\Очень_надо.FormPatients.resources
+C:\Users\User\Desktop\надо\nova\Очень надо\obj\Debug\Очень_надо.Properties.Resources.resources
+C:\Users\User\Desktop\надо\nova\Очень надо\obj\Debug\Очень надо.csproj.GenerateResource.cache
+C:\Users\User\Desktop\надо\nova\Очень надо\obj\Debug\Очень надо.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\надо\nova\Очень надо\obj\Debug\Очень надо.csproj.Up2Date
+C:\Users\User\Desktop\надо\nova\Очень надо\obj\Debug\Очень надо.exe
+C:\Users\User\Desktop\надо\nova\Очень надо\obj\Debug\Очень надо.pdb
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Очень надо.exe.config
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Очень надо.exe
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Очень надо.pdb
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.barcodes.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-adapter.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.commons.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.forms.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.io.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.kernel.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.layout.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.pdfa.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.pdfua.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.sign.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.styledxmlparser.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.svg.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Buffers.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Memory.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Security.AccessControl.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Security.Cryptography.Xml.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.ValueTuple.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\bcpkix-fips-1.0.2.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\bc-fips-1.0.2.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.barcodes.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-adapter.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.commons.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.forms.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.io.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.kernel.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.layout.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.pdfa.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.pdfua.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.sign.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.styledxmlparser.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.svg.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Buffers.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Memory.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Security.AccessControl.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Security.Cryptography.Xml.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\System.ValueTuple.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.xml
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\obj\Debug\Очень надо.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\obj\Debug\Очень_надо.FormLogin.resources
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\obj\Debug\Очень_надо.FormPatientInfo.resources
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\obj\Debug\Очень_надо.FormAssignBed.resources
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\obj\Debug\Очень_надо.FormAddStaff.resources
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\obj\Debug\Очень_надо.FormAdmin.resources
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\obj\Debug\Очень_надо.FormEditPatient.resources
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\obj\Debug\Очень_надо.FormPatients.resources
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\obj\Debug\Очень_надо.Properties.Resources.resources
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\obj\Debug\Очень надо.csproj.GenerateResource.cache
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\obj\Debug\Очень надо.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\obj\Debug\Очень надо.csproj.Up2Date
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\obj\Debug\Очень надо.exe
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\obj\Debug\Очень надо.pdb
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\obj\Debug\Очень_надо.BaseForm.resources
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\MetroFramework.dll
+C:\Users\User\Desktop\надо\надо\хз\Очень надо\bin\Debug\MetroFramework.Fonts.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\obj\Debug\Очень надо.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.BaseForm.resources
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.FormLogin.resources
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.FormPatientInfo.resources
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.FormAssignBed.resources
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.FormAddStaff.resources
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.FormAdmin.resources
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.FormEditPatient.resources
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.FormPatients.resources
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.Properties.Resources.resources
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\obj\Debug\Очень надо.csproj.GenerateResource.cache
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\obj\Debug\Очень надо.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\obj\Debug\Очень надо.exe
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\obj\Debug\Очень надо.pdb
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Очень надо.exe.config
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Очень надо.exe
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Очень надо.pdb
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.barcodes.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-adapter.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.commons.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.forms.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.io.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.kernel.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.layout.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.pdfa.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.pdfua.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.sign.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.styledxmlparser.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.svg.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\MetroFramework.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\MetroFramework.Fonts.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Buffers.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Memory.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Security.AccessControl.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Security.Cryptography.Xml.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.ValueTuple.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\bcpkix-fips-1.0.2.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\bc-fips-1.0.2.dll
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.barcodes.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-adapter.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.commons.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.forms.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.io.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.kernel.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.layout.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.pdfa.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.pdfua.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.sign.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.styledxmlparser.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.svg.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Buffers.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Memory.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Security.AccessControl.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Security.Cryptography.Xml.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\System.ValueTuple.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.xml
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\obj\Debug\Очень надо.csproj.Up2Date
+C:\Users\User\Desktop\надо — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.BedControl.resources
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Очень надо.exe.config
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Очень надо.exe
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Очень надо.pdb
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.barcodes.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-adapter.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.commons.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.forms.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.io.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.kernel.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.layout.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.pdfa.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.pdfua.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.sign.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.styledxmlparser.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.svg.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\MetroFramework.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\MetroFramework.Fonts.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Buffers.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Memory.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Security.AccessControl.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Security.Cryptography.Xml.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.ValueTuple.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\bcpkix-fips-1.0.2.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\bc-fips-1.0.2.dll
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.barcodes.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-adapter.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.commons.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.forms.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.io.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.kernel.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.layout.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.pdfa.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.pdfua.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.sign.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.styledxmlparser.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.svg.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Buffers.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Memory.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Security.AccessControl.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Security.Cryptography.Xml.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\System.ValueTuple.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.xml
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\obj\Debug\Очень надо.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.BaseForm.resources
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.BedControl.resources
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.FormLogin.resources
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.FormPatientInfo.resources
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.FormAssignBed.resources
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.FormAddStaff.resources
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.FormAdmin.resources
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.FormEditPatient.resources
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.FormPatients.resources
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\obj\Debug\Очень_надо.Properties.Resources.resources
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\obj\Debug\Очень надо.csproj.GenerateResource.cache
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\obj\Debug\Очень надо.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\obj\Debug\Очень надо.csproj.Up2Date
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\obj\Debug\Очень надо.exe
+C:\Users\User\Desktop\резерв — копия\надо\хз\Очень надо\obj\Debug\Очень надо.pdb
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Очень надо.exe.config
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Очень надо.exe
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Очень надо.pdb
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.barcodes.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-adapter.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.commons.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.forms.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.io.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.kernel.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.layout.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.pdfa.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.pdfua.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.sign.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.styledxmlparser.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.svg.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\MetroFramework.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\MetroFramework.Fonts.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Buffers.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Memory.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Security.AccessControl.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Security.Cryptography.Xml.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.ValueTuple.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\bcpkix-fips-1.0.2.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\bc-fips-1.0.2.dll
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.barcodes.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-adapter.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.commons.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.forms.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.io.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.kernel.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.layout.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.pdfa.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.pdfua.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.sign.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.styledxmlparser.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.svg.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Buffers.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Memory.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Security.AccessControl.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Security.Cryptography.Xml.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\System.ValueTuple.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.xml
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\obj\Debug\Очень надо.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\obj\Debug\Очень_надо.BaseForm.resources
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\obj\Debug\Очень_надо.BedControl.resources
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\obj\Debug\Очень_надо.FormLogin.resources
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\obj\Debug\Очень_надо.FormPatientInfo.resources
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\obj\Debug\Очень_надо.FormAssignBed.resources
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\obj\Debug\Очень_надо.FormAddStaff.resources
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\obj\Debug\Очень_надо.FormAdmin.resources
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\obj\Debug\Очень_надо.FormEditPatient.resources
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\obj\Debug\Очень_надо.FormPatients.resources
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\obj\Debug\Очень_надо.Properties.Resources.resources
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\obj\Debug\Очень надо.csproj.GenerateResource.cache
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\obj\Debug\Очень надо.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\obj\Debug\Очень надо.csproj.Up2Date
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\obj\Debug\Очень надо.exe
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\obj\Debug\Очень надо.pdb
+C:\Users\User\Desktop\резерв — провал1\надо\хз\Очень надо\obj\Debug\BedControl.resources
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Очень надо.exe.config
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Очень надо.exe
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Очень надо.pdb
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\BouncyCastle.Crypto.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\BouncyCastle.Cryptography.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.barcodes.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.bouncy-castle-adapter.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.bouncy-castle-connector.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.commons.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.forms.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.io.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.kernel.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.layout.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.pdfa.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.pdfua.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.sign.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.styledxmlparser.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.svg.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\MetroFramework.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\MetroFramework.Fonts.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Microsoft.Extensions.Logging.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Microsoft.Extensions.Options.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Newtonsoft.Json.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Buffers.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Memory.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Numerics.Vectors.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Security.AccessControl.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Security.Cryptography.Xml.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Security.Principal.Windows.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.ValueTuple.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\bcpkix-fips-1.0.2.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\bc-fips-1.0.2.dll
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\BouncyCastle.Cryptography.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.barcodes.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.bouncy-castle-adapter.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.bouncy-castle-connector.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.commons.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.forms.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.io.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.kernel.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.layout.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.pdfa.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.pdfua.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.sign.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.styledxmlparser.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.svg.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Microsoft.Extensions.Logging.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Microsoft.Extensions.Options.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\Newtonsoft.Json.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Buffers.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Memory.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Numerics.Vectors.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Security.AccessControl.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Security.Cryptography.Xml.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Security.Principal.Windows.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\System.ValueTuple.xml
+E:\ИС-41 ПМ04\213\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.xml
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень надо.csproj.AssemblyReference.cache
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень_надо.BaseForm.resources
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень_надо.BedControl.resources
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень_надо.FormBedOverview.resources
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень_надо.FormLogin.resources
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень_надо.FormPatientInfo.resources
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень_надо.FormAssignBed.resources
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень_надо.FormAddStaff.resources
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень_надо.FormAdmin.resources
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень_надо.FormEditPatient.resources
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень_надо.FormPatients.resources
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень_надо.Properties.Resources.resources
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень_надо.UserControl2.resources
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень надо.csproj.GenerateResource.cache
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень надо.csproj.CoreCompileInputs.cache
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень надо.csproj.Up2Date
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень надо.exe
+E:\ИС-41 ПМ04\213\Очень надо\obj\Debug\Очень надо.pdb
+E:\213\Очень надо\bin\Debug\Очень надо.exe.config
+E:\213\Очень надо\bin\Debug\Очень надо.exe
+E:\213\Очень надо\bin\Debug\Очень надо.pdb
+E:\213\Очень надо\bin\Debug\BouncyCastle.Crypto.dll
+E:\213\Очень надо\bin\Debug\BouncyCastle.Cryptography.dll
+E:\213\Очень надо\bin\Debug\itext.barcodes.dll
+E:\213\Очень надо\bin\Debug\itext.bouncy-castle-adapter.dll
+E:\213\Очень надо\bin\Debug\itext.bouncy-castle-connector.dll
+E:\213\Очень надо\bin\Debug\itext.commons.dll
+E:\213\Очень надо\bin\Debug\itext.forms.dll
+E:\213\Очень надо\bin\Debug\itext.io.dll
+E:\213\Очень надо\bin\Debug\itext.kernel.dll
+E:\213\Очень надо\bin\Debug\itext.layout.dll
+E:\213\Очень надо\bin\Debug\itext.pdfa.dll
+E:\213\Очень надо\bin\Debug\itext.pdfua.dll
+E:\213\Очень надо\bin\Debug\itext.sign.dll
+E:\213\Очень надо\bin\Debug\itext.styledxmlparser.dll
+E:\213\Очень надо\bin\Debug\itext.svg.dll
+E:\213\Очень надо\bin\Debug\MetroFramework.dll
+E:\213\Очень надо\bin\Debug\MetroFramework.Fonts.dll
+E:\213\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+E:\213\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\213\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+E:\213\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+E:\213\Очень надо\bin\Debug\Microsoft.Extensions.Logging.dll
+E:\213\Очень надо\bin\Debug\Microsoft.Extensions.Options.dll
+E:\213\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.dll
+E:\213\Очень надо\bin\Debug\Newtonsoft.Json.dll
+E:\213\Очень надо\bin\Debug\System.Buffers.dll
+E:\213\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+E:\213\Очень надо\bin\Debug\System.Memory.dll
+E:\213\Очень надо\bin\Debug\System.Numerics.Vectors.dll
+E:\213\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\213\Очень надо\bin\Debug\System.Security.AccessControl.dll
+E:\213\Очень надо\bin\Debug\System.Security.Cryptography.Xml.dll
+E:\213\Очень надо\bin\Debug\System.Security.Principal.Windows.dll
+E:\213\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\213\Очень надо\bin\Debug\System.ValueTuple.dll
+E:\213\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.dll
+E:\213\Очень надо\bin\Debug\bcpkix-fips-1.0.2.dll
+E:\213\Очень надо\bin\Debug\bc-fips-1.0.2.dll
+E:\213\Очень надо\bin\Debug\BouncyCastle.Cryptography.xml
+E:\213\Очень надо\bin\Debug\itext.barcodes.xml
+E:\213\Очень надо\bin\Debug\itext.bouncy-castle-adapter.xml
+E:\213\Очень надо\bin\Debug\itext.bouncy-castle-connector.xml
+E:\213\Очень надо\bin\Debug\itext.commons.xml
+E:\213\Очень надо\bin\Debug\itext.forms.xml
+E:\213\Очень надо\bin\Debug\itext.io.xml
+E:\213\Очень надо\bin\Debug\itext.kernel.xml
+E:\213\Очень надо\bin\Debug\itext.layout.xml
+E:\213\Очень надо\bin\Debug\itext.pdfa.xml
+E:\213\Очень надо\bin\Debug\itext.pdfua.xml
+E:\213\Очень надо\bin\Debug\itext.sign.xml
+E:\213\Очень надо\bin\Debug\itext.styledxmlparser.xml
+E:\213\Очень надо\bin\Debug\itext.svg.xml
+E:\213\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+E:\213\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+E:\213\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+E:\213\Очень надо\bin\Debug\Microsoft.Extensions.Logging.xml
+E:\213\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+E:\213\Очень надо\bin\Debug\Microsoft.Extensions.Options.xml
+E:\213\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.xml
+E:\213\Очень надо\bin\Debug\Newtonsoft.Json.xml
+E:\213\Очень надо\bin\Debug\System.Buffers.xml
+E:\213\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+E:\213\Очень надо\bin\Debug\System.Memory.xml
+E:\213\Очень надо\bin\Debug\System.Numerics.Vectors.xml
+E:\213\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\213\Очень надо\bin\Debug\System.Security.AccessControl.xml
+E:\213\Очень надо\bin\Debug\System.Security.Cryptography.Xml.xml
+E:\213\Очень надо\bin\Debug\System.Security.Principal.Windows.xml
+E:\213\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.xml
+E:\213\Очень надо\bin\Debug\System.ValueTuple.xml
+E:\213\Очень надо\bin\Debug\itext.bouncy-castle-fips-adapter.xml
+E:\213\Очень надо\obj\Debug\Очень надо.csproj.AssemblyReference.cache
+E:\213\Очень надо\obj\Debug\Очень_надо.BaseForm.resources
+E:\213\Очень надо\obj\Debug\Очень_надо.BedControl.resources
+E:\213\Очень надо\obj\Debug\Очень_надо.FormBedOverview.resources
+E:\213\Очень надо\obj\Debug\Очень_надо.FormLogin.resources
+E:\213\Очень надо\obj\Debug\Очень_надо.FormMain.resources
+E:\213\Очень надо\obj\Debug\Очень_надо.FormPatientInfo.resources
+E:\213\Очень надо\obj\Debug\Очень_надо.FormAssignBed.resources
+E:\213\Очень надо\obj\Debug\Очень_надо.FormAddStaff.resources
+E:\213\Очень надо\obj\Debug\Очень_надо.FormAdmin.resources
+E:\213\Очень надо\obj\Debug\Очень_надо.FormEditPatient.resources
+E:\213\Очень надо\obj\Debug\Очень_надо.FormPatients.resources
+E:\213\Очень надо\obj\Debug\Очень_надо.FormPrintDocuments.resources
+E:\213\Очень надо\obj\Debug\Очень_надо.FormSelectPatient.resources
+E:\213\Очень надо\obj\Debug\Очень_надо.Properties.Resources.resources
+E:\213\Очень надо\obj\Debug\Очень_надо.UserControl2.resources
+E:\213\Очень надо\obj\Debug\Очень надо.csproj.GenerateResource.cache
+E:\213\Очень надо\obj\Debug\Очень надо.csproj.CoreCompileInputs.cache
+E:\213\Очень надо\obj\Debug\Очень надо.csproj.Up2Date
+E:\213\Очень надо\obj\Debug\Очень надо.exe
+E:\213\Очень надо\obj\Debug\Очень надо.pdb
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Очень надо.exe.config
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Очень надо.exe
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Очень надо.pdb
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.barcodes.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.bouncy-castle-adapter.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.commons.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.forms.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.io.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.kernel.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.layout.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.pdfa.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.pdfua.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.sign.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.styledxmlparser.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.svg.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\MetroFramework.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\MetroFramework.Fonts.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Buffers.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Memory.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Security.AccessControl.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Security.Cryptography.Xml.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.ValueTuple.dll
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.barcodes.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.bouncy-castle-adapter.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.commons.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.forms.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.io.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.kernel.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.layout.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.pdfa.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.pdfua.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.sign.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.styledxmlparser.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\itext.svg.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Buffers.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Memory.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Security.AccessControl.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Security.Cryptography.Xml.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\213\Очень надо\bin\Debug\System.ValueTuple.xml
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень надо.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.BaseForm.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.BedControl.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormBedOverview.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormLogin.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormMain.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormMonthSelector.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormPatientInfo.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormAssignBed.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormAddStaff.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormAdmin.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormEditPatient.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormPatients.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormPrintDocuments.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormSelectPatient.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.Properties.Resources.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.UserControl2.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень надо.csproj.GenerateResource.cache
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень надо.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень надо.csproj.Up2Date
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень надо.exe
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень надо.pdb

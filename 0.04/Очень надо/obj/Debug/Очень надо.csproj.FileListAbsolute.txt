@@ -1,0 +1,17 @@
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень надо.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.BaseForm.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.BedControl.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormBedOverview.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormDateRange.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormLogin.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormMain.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormPatientInfo.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormAssignBed.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormAddStaff.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormAdmin.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormEditPatient.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormPatients.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormPrintDocuments.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.FormSelectPatient.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень_надо.UserControl2.resources
+C:\Users\User\Desktop\213\Очень надо\obj\Debug\Очень надо.csproj.GenerateResource.cache

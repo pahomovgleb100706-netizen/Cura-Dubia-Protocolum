@@ -1,0 +1,190 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 YaBrowser/25.10.0.0 Safari/537.36" version="29.1.1">
+  <diagram name="Страница — 1" id="t6ChvMudRYy06abYe2FU">
+    <mxGraphModel dx="1169" dy="1115" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="0" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GNyCndDcL-ViafEbCJne-5" edge="1" parent="1" source="GNyCndDcL-ViafEbCJne-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="GNyCndDcL-ViafEbCJne-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="290" />
+              <mxPoint x="210" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Сотрудники приемного&lt;div&gt;&amp;nbsp;отделения&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="140" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-4" edge="1" parent="1" source="GNyCndDcL-ViafEbCJne-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="GNyCndDcL-ViafEbCJne-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="290" />
+              <mxPoint x="450" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Врач" vertex="1">
+          <mxGeometry height="60" width="30" x="460" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Вход в систему" vertex="1">
+          <mxGeometry height="40" width="120" x="260" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-6" edge="1" parent="1" source="GNyCndDcL-ViafEbCJne-1" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="GNyCndDcL-ViafEbCJne-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="180" y="230" as="sourcePoint" />
+            <mxPoint x="180" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-7" edge="1" parent="1" source="GNyCndDcL-ViafEbCJne-2" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="230" as="sourcePoint" />
+            <mxPoint x="410" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-8" edge="1" parent="1" source="GNyCndDcL-ViafEbCJne-2" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.453;entryY=1.02;entryDx=0;entryDy=0;entryPerimeter=0;" target="GNyCndDcL-ViafEbCJne-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="500" y="250" as="sourcePoint" />
+            <mxPoint x="560" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-9" edge="1" parent="1" source="GNyCndDcL-ViafEbCJne-2" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.467;entryY=1.02;entryDx=0;entryDy=0;entryPerimeter=0;" target="GNyCndDcL-ViafEbCJne-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="474.8" y="220" as="sourcePoint" />
+            <mxPoint x="480" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Выписывание пациента или его перевод" vertex="1">
+          <mxGeometry height="50" width="140" x="310" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="После осмотра подтверждение&amp;nbsp; госпитализации&amp;nbsp;" vertex="1">
+          <mxGeometry height="50" width="150" x="530" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="обозначить поврежденную койку&amp;nbsp;" vertex="1">
+          <mxGeometry height="50" width="140" x="440" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-13" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="70" as="sourcePoint" />
+            <mxPoint x="530" y="10" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-15" edge="1" parent="1" source="GNyCndDcL-ViafEbCJne-11" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.717;entryY=0.97;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="GNyCndDcL-ViafEbCJne-16" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="600" y="140" as="sourcePoint" />
+            <mxPoint x="560" y="20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-22" edge="1" parent="1" source="GNyCndDcL-ViafEbCJne-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;dashed=1;" target="GNyCndDcL-ViafEbCJne-21">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="420.0000000000001" y="40" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-16" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Сохранить результат" vertex="1">
+          <mxGeometry height="50" width="110" x="480" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Добавление нового пациента&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="150" x="107.5" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-18" edge="1" parent="1" source="GNyCndDcL-ViafEbCJne-17" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;" target="GNyCndDcL-ViafEbCJne-19" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="140" as="sourcePoint" />
+            <mxPoint x="190" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Смотрит доступные койки" vertex="1">
+          <mxGeometry height="40" width="145" x="115" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-21" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="данные обновились" vertex="1">
+          <mxGeometry height="50" width="120" x="280" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-23" edge="1" parent="1" source="GNyCndDcL-ViafEbCJne-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.586;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="GNyCndDcL-ViafEbCJne-19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="70" />
+              <mxPoint x="270" y="70" />
+              <mxPoint x="270" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-24" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="назначает палату" vertex="1">
+          <mxGeometry height="40" width="145" x="115" y="-30" as="geometry" />
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-25" edge="1" parent="1" source="GNyCndDcL-ViafEbCJne-19" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;dashed=1;" target="GNyCndDcL-ViafEbCJne-24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="30" as="sourcePoint" />
+            <mxPoint x="240" y="-20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-26" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Заполняет анкету пациента" vertex="1">
+          <mxGeometry height="50" width="145" x="110" y="-110" as="geometry" />
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-27" edge="1" parent="1" source="GNyCndDcL-ViafEbCJne-24" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.471;exitY=-0.01;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;" target="GNyCndDcL-ViafEbCJne-26" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="-50" as="sourcePoint" />
+            <mxPoint x="240" y="-100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-28" edge="1" parent="1" source="GNyCndDcL-ViafEbCJne-26" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="GNyCndDcL-ViafEbCJne-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="-85" />
+            </Array>
+            <mxPoint x="255" y="-35" as="sourcePoint" />
+            <mxPoint x="691.3333129882812" y="-80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-30" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="внесены поправки в ежемесячный отчет" vertex="1">
+          <mxGeometry height="50" width="120" x="240" y="-70" as="geometry" />
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-32" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Готовый отчет&amp;nbsp;" vertex="1">
+          <mxGeometry height="50" width="120" x="380" y="-80" as="geometry" />
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-34" edge="1" parent="1" source="GNyCndDcL-ViafEbCJne-21" style="endArrow=classic;html=1;rounded=0;exitX=0.278;exitY=0.073;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;" target="GNyCndDcL-ViafEbCJne-30" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="340" y="19.289321881345245" as="sourcePoint" />
+            <mxPoint x="340" y="-30.710678118654755" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-35" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="GNyCndDcL-ViafEbCJne-32" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="360" y="-55" as="sourcePoint" />
+            <mxPoint x="450.71067811865476" y="-55" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GNyCndDcL-ViafEbCJne-14" edge="1" parent="1" source="GNyCndDcL-ViafEbCJne-10" style="endArrow=classic;html=1;rounded=0;exitX=0.619;exitY=-0.027;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.198;entryY=0.909;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="GNyCndDcL-ViafEbCJne-16" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="110" as="sourcePoint" />
+            <mxPoint x="500" y="10" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="beKY2hNzZB5a6u3JdxyN-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Администратор" vertex="1">
+          <mxGeometry height="60" width="30" x="305" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="beKY2hNzZB5a6u3JdxyN-2" edge="1" parent="1" source="beKY2hNzZB5a6u3JdxyN-1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="GNyCndDcL-ViafEbCJne-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="360" as="sourcePoint" />
+            <mxPoint x="370" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="beKY2hNzZB5a6u3JdxyN-3" edge="1" parent="1" source="beKY2hNzZB5a6u3JdxyN-1" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="beKY2hNzZB5a6u3JdxyN-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="350" y="420" as="sourcePoint" />
+            <mxPoint x="400" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="beKY2hNzZB5a6u3JdxyN-5" edge="1" parent="1" source="beKY2hNzZB5a6u3JdxyN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.504;entryDx=0;entryDy=0;entryPerimeter=0;" target="beKY2hNzZB5a6u3JdxyN-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="400.3103448275863" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="beKY2hNzZB5a6u3JdxyN-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Добавление и удаление персонала&amp;nbsp;" vertex="1">
+          <mxGeometry height="80" width="120" x="390" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="beKY2hNzZB5a6u3JdxyN-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Изменения логинов и паролей персонала" vertex="1">
+          <mxGeometry height="80" width="130" x="560" y="360" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
